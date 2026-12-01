@@ -3,17 +3,17 @@ const DE = document.documentElement.lang === 'de';
 const TXT = DE ? {
   menuOpen: 'Menü öffnen', menuClose: 'Menü schließen', rail: 'Abschnitte der Seite',
   picked: (p) => `„${p}“ ausgewählt — schon im Anfrageformular eingetragen`,
-  success: 'Danke! Ich melde mich innerhalb eines Werktags bei Ihnen.',
+  success: 'Danke! Wir melden uns innerhalb eines Werktags bei Ihnen.',
   invalid: 'Bitte Name und Kontakt angeben und der Datenverarbeitung zustimmen.',
-  sending: 'Wird gesendet…', sent: 'Anfrage gesendet — ich melde mich bald',
-  failed: 'Senden hat nicht geklappt. Schreiben Sie mir per WhatsApp oder E-Mail.',
+  sending: 'Wird gesendet…', sent: 'Anfrage gesendet — wir melden uns bald',
+  failed: 'Senden hat nicht geklappt. Schreiben Sie uns per WhatsApp oder E-Mail.',
 } : {
   menuOpen: 'Открыть меню', menuClose: 'Закрыть меню', rail: 'Разделы страницы',
   picked: (p) => `«${p}» выбран — он уже в форме заявки`,
-  success: 'Спасибо! Я свяжусь с вами в течение рабочего дня.',
+  success: 'Спасибо! Мы свяжемся с вами в течение рабочего дня.',
   invalid: 'Заполните имя, контакт и подтвердите согласие на обработку данных.',
-  sending: 'Отправляем…', sent: 'Заявка отправлена — скоро отвечу',
-  failed: 'Не получилось отправить. Напишите мне в WhatsApp или на почту.',
+  sending: 'Отправляем…', sent: 'Заявка отправлена — скоро ответим',
+  failed: 'Не получилось отправить. Напишите нам в WhatsApp или на почту.',
 };
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
