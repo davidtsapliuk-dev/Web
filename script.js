@@ -3,6 +3,7 @@ const DE = document.documentElement.lang === 'de';
 const TXT = DE ? {
   menuOpen: 'Menü öffnen', menuClose: 'Menü schließen', rail: 'Abschnitte der Seite',
   picked: (p) => `„${p}“ ausgewählt — schon im Anfrageformular eingetragen`,
+  addon: (p) => `${p} hinzugefügt — wählen Sie dazu ein Paket im Formular`,
   success: 'Danke! Wir melden uns innerhalb eines Werktags bei Ihnen.',
   invalid: 'Bitte Name und Kontakt angeben und der Datenverarbeitung zustimmen.',
   sending: 'Wird gesendet…', sent: 'Anfrage gesendet — wir melden uns bald',
@@ -10,6 +11,7 @@ const TXT = DE ? {
 } : {
   menuOpen: 'Открыть меню', menuClose: 'Закрыть меню', rail: 'Разделы страницы',
   picked: (p) => `«${p}» выбран — он уже в форме заявки`,
+  addon: (p) => `${p} добавлен — выберите к нему тариф в форме`,
   success: 'Спасибо! Мы свяжемся с вами в течение рабочего дня.',
   invalid: 'Заполните имя, контакт и подтвердите согласие на обработку данных.',
   sending: 'Отправляем…', sent: 'Заявка отправлена — скоро ответим',
@@ -363,6 +365,15 @@ function notify(text) {
   }
   document.addEventListener('visibilitychange', loop);
 })();
+
+/* ---------- Дополнение AI+ → форма ---------- */
+document.querySelectorAll('[data-addon]').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const box = document.querySelector(`input[name="addon"][value="${btn.dataset.addon}"]`);
+    if (box) box.checked = true;
+    notify(TXT.addon(btn.dataset.addon));
+  });
+});
 
 /* ---------- Тариф → форма ---------- */
 document.querySelectorAll('[data-plan]').forEach((btn) => {

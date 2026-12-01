@@ -499,7 +499,7 @@ a { color: inherit; }
 .work__cta { margin: 48px 0 0; text-align: center; }
 
 /* ---------- Тарифы ---------- */
-.plans { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; perspective: 1200px; }
+.plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; perspective: 1200px; }
 .plan {
   position: relative; isolation: isolate; overflow: hidden;
   display: flex; flex-direction: column;
@@ -538,6 +538,12 @@ a { color: inherit; }
   animation: spin 5s linear infinite;
 }
 @keyframes spin { to { --angle: 360deg; } }
+/* AI+ — дополнение к любому тарифу: пунктирная рамка, как «подключаемый модуль» */
+.plan--addon { border: 1.5px dashed rgba(95, 212, 255, .45); background: radial-gradient(90% 60% at 100% 0%, rgba(95, 212, 255, .12), transparent 70%), linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.01)); }
+.plan--addon:hover { border-color: var(--g3); }
+.plan--addon .plan__name { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.badge--addon { background: transparent; color: var(--g3); border: 1px solid rgba(95, 212, 255, .5); }
+.pick__opts--addon { margin-top: 10px; }
 
 /* ---------- Студия ---------- */
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }

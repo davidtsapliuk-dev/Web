@@ -73,6 +73,16 @@ T={
 'Отправить заявку':'Anfrage senden','Наверх ↑':'Nach oben ↑',
 'Независимая веб-студия: сайты компаний и лендинги с индивидуальным дизайном, ручным кодом и соблюдением DSGVO.':'Unabhängiges Webdesign-Studio: Firmenwebsites und Landingpages mit individuellem Design, handgeschriebenem Code und DSGVO-konform.',
 'Clearline Studio — на главную':'Clearline Studio — zur Startseite','Язык сайта':'Sprache der Website','Открыть меню':'Menü öffnen',
+'Дополнение':'Erweiterung','к любому тарифу':'zu jedem Paket',
+'(подключается к лендингу или сайту компании)':'(für die Landingpage oder die Firmenwebsite)',
+'+ 1–2 недели':'+ 1–2 Wochen',
+'AI-ассистент на сайте, отвечает клиентам 24/7':'KI-Assistent auf der Website, beantwortet Kundenfragen rund um die Uhr',
+'Знает ваши услуги, цены и частые вопросы':'Kennt Ihre Leistungen, Preise und häufigen Fragen',
+'Принимает заявки и записи':'Nimmt Anfragen und Terminwünsche entgegen',
+'Пересылает заявки в WhatsApp или на почту':'Leitet Anfragen per WhatsApp oder E-Mail weiter',
+'Отвечает на языке клиента':'Antwortet in der Sprache des Kunden',
+'Настройка под DSGVO':'DSGVO-konforme Einrichtung',
+'Добавить':'Hinzufügen',
 }
 # hero word
 s,n=re.subn(r'<span class="hero__word" aria-label="Сайты">.*?<span class="hero__line"','<span class="hero__word" aria-label="Websites">'+''.join(f'<span class="ch" aria-hidden="true">{c}</span>' for c in 'Websites')+'<span class="hero__line"',s,flags=re.S); assert n==1
