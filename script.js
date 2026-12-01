@@ -55,30 +55,6 @@ if (!('IntersectionObserver' in window)) {
   reveals.forEach((el) => io.observe(el));
 }
 
-/* ---------- Манифест: слова загораются по мере прокрутки ---------- */
-const scrubEl = document.querySelector('[data-scrub]');
-let scrubWords = [];
-if (scrubEl) {
-  const words = scrubEl.textContent.trim().split(/\s+/);
-  scrubEl.textContent = '';
-  words.forEach((w, i) => {
-    const span = document.createElement('span');
-    span.className = 'w';
-    span.textContent = w;
-    scrubEl.appendChild(span);
-    if (i < words.length - 1) scrubEl.appendChild(document.createTextNode(' '));
-  });
-  scrubWords = [...scrubEl.querySelectorAll('.w')];
-}
-function updateScrub() {
-  if (!scrubEl) return;
-  const r = scrubEl.getBoundingClientRect();
-  const vh = window.innerHeight;
-  const p = clamp((vh * 0.85 - r.top) / (r.height + vh * 0.3), 0, 1);
-  const lit = Math.round(p * scrubWords.length);
-  scrubWords.forEach((w, i) => w.classList.toggle('on', i < lit));
-}
-
 /* ---------- Процесс: горизонтальная прокрутка ---------- */
 // Поддерживает ли браузер анимации, привязанные к прокрутке (CSS animation-timeline)
 const SDA = !!(window.CSS && CSS.supports && CSS.supports('animation-timeline: view()'));
@@ -207,7 +183,6 @@ function onScroll() {
   hdr.classList.toggle('is-scrolled', y > 20);
   if (!nav.classList.contains('is-open')) hdr.classList.toggle('is-hidden', y > lastY && y > 400);
   lastY = y;
-  updateScrub();
   updateHScroll();
   updateNav();
   updateRail();

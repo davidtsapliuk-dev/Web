@@ -11,8 +11,6 @@ T={
 'Услуги':'Leistungen','Работы':'Arbeiten','Процесс':'Ablauf','Цены':'Preise','Студия':'Studio',
 'Обсудить проект':'Projekt besprechen',
 'Индивидуальный дизайн, ручной код и внимание к каждой детали. Без шаблонов, конструкторов и посредников.':'Individuelles Design, handgeschriebener Code und Liebe zum Detail. Ohne Templates, Baukästen und Vermittler.',
-'Манифест':'Manifest',
-'Я не продаю шаблоны и не прячусь за менеджерами. В студии только я, и каждый сайт я делаю так,\n          будто он мой собственный: быстрым, честным, красивым до последнего пикселя\n          и&nbsp;понятным с&nbsp;первой секунды.':'Ich verkaufe keine Templates und verstecke mich nicht hinter Managern. Im Studio gibt es nur mich,\n          und jede Website baue ich so, als wäre es meine eigene: schnell, ehrlich, schön bis zum letzten Pixel\n          und verständlich ab der ersten Sekunde.',
 '01 — Услуги':'01 — Leistungen','Что я делаю':'Was ich mache',
 'Дизайн':'Design',
 'Структура, прототип и макеты для всех экранов. С нуля, под ваш бизнес.':'Struktur, Prototyp und Layouts für alle Bildschirme. Von Grund auf, für Ihr Unternehmen.',
