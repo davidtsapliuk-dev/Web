@@ -53,7 +53,7 @@ T={
 'До 2 дополнительных языков':'Bis zu 2 zusätzliche Sprachen','SEO-основа и DSGVO':'SEO-Grundlagen und DSGVO',
 '05 — Студия':'05 — Studio','Прямой контакт.':'Direkter Kontakt.','Без посредников.':'Ohne Vermittler.',
 'контактное лицо от брифа до запуска':'Ansprechpartner vom Briefing bis zum Launch','шаблонов и конструкторов':'Templates und Baukästen',
-'проекта одновременно, не больше':'Projekte gleichzeitig, nicht mehr',
+'проект одновременно, не больше':'Projekt gleichzeitig, nicht mehr',
 '06 — Вопросы':'06 — Fragen','Частые вопросы':'Häufige Fragen',
 'Может ли цена вырасти в процессе?':'Kann der Preis während des Projekts steigen?',
 'Нет. Итоговая стоимость фиксирована: она определяется выбранным тарифом и указывается в договоре. Никаких скрытых доплат и сюрпризов: если вы сами захотите добавить что-то сверх оговорённого, мы сначала назовём цену, и без вашего согласия она не изменится.':'Nein. Der Endpreis ist fest: Er ergibt sich aus dem gewählten Paket und steht im Vertrag. Keine versteckten Zusatzkosten, keine Überraschungen: Wenn Sie selbst etwas über den vereinbarten Umfang hinaus wünschen, nennen wir zuerst den Preis — ohne Ihre Zustimmung ändert sich nichts.',
