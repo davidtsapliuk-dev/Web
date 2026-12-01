@@ -148,8 +148,16 @@ function updateSteps() {
   const hr = hs.getBoundingClientRect();
   if (hr.bottom < 0 || hr.top > window.innerHeight) return; // раздел далеко — не считаем
   const horizontal = hs && hs.classList.contains('hscroll--on');
-  const cx = window.innerWidth * 0.55;
+  let cx = window.innerWidth * 0.55;
   const cy = window.innerHeight * 0.5;
+  // Лента упирается в правый край раньше, чем последний шаг доезжает до 55% экрана,
+  // поэтому точка «фокуса» едет вправо вместе с прокруткой и в конце стоит на центре последнего шага
+  if (horizontal && hsDistance) {
+    const p = clamp(-hr.top / hsDistance, 0, 1);
+    const lr = steps[steps.length - 1].getBoundingClientRect();
+    const lastEnd = lr.left + lr.width / 2 - (1 - p) * hsDistance; // центр последнего шага в конце прокрутки
+    cx += (lastEnd - cx) * p;
+  }
   let best = null;
   let bestD = Infinity;
   steps.forEach((st) => {
