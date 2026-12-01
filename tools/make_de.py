@@ -53,8 +53,7 @@ T={
 'До 2 дополнительных языков':'Bis zu 2 zusätzliche Sprachen','SEO-основа и DSGVO':'SEO-Grundlagen und DSGVO',
 '05 — Студия':'05 — Studio','Прямой контакт.':'Direkter Kontakt.','Без посредников.':'Ohne Vermittler.',
 'контактное лицо от брифа до запуска':'Ansprechpartner vom Briefing bis zum Launch','шаблонов и конструкторов':'Templates und Baukästen',
-'проекта одновременно, не больше':'Projekte gleichzeitig, nicht mehr','Давид':'David',
-'Основатель студии. Ведёт ваш проект от первого брифа до запуска — вы всегда знаете, к кому обратиться.':'Gründer des Studios. Begleitet Ihr Projekt vom ersten Briefing bis zum Launch — Sie wissen immer, an wen Sie sich wenden können.',
+'проекта одновременно, не больше':'Projekte gleichzeitig, nicht mehr',
 '06 — Вопросы':'06 — Fragen','Частые вопросы':'Häufige Fragen',
 'Может ли цена вырасти в процессе?':'Kann der Preis während des Projekts steigen?',
 'Нет. Итоговая стоимость фиксирована: она определяется выбранным тарифом и указывается в договоре. Никаких скрытых доплат и сюрпризов: если вы сами захотите добавить что-то сверх оговорённого, мы сначала назовём цену, и без вашего согласия она не изменится.':'Nein. Der Endpreis ist fest: Er ergibt sich aus dem gewählten Paket und steht im Vertrag. Keine versteckten Zusatzkosten, keine Überraschungen: Wenn Sie selbst etwas über den vereinbarten Umfang hinaus wünschen, nennen wir zuerst den Preis — ohne Ihre Zustimmung ändert sich nichts.',
@@ -81,7 +80,6 @@ s,n=re.subn(r'Datenschutzerklärung</a>\.','Datenschutzerklärung</a> ein.',s); 
 for k in sorted(T,key=len,reverse=True):
     if k not in s: print('MISSING',repr(k[:50])); continue
     s=s.replace(k,T[k])
-s=re.sub(r'(<div class="person__ava"[^>]*>)Д<','\\1D<',s)
 s=s.replace('<html lang="ru">','<html lang="de">')
 s=s.replace('<a href="index.html" lang="ru" hreflang="ru" aria-current="page">RU</a><a href="de.html" lang="de" hreflang="de">DE</a>','<a href="index.html" lang="ru" hreflang="ru">RU</a><a href="de.html" lang="de" hreflang="de" aria-current="page">DE</a>')
 left=[m for m in re.findall(r'>([^<>]*[А-Яа-яЁё][^<>]*)<',s)]

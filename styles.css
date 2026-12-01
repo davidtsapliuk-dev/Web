@@ -545,13 +545,6 @@ a { color: inherit; }
 .stat + .stat { padding-left: 32px; border-left: 1px solid var(--line); }
 .stat__num { margin: 0 0 .3rem; font-family: var(--display); font-size: clamp(3.4rem, 8vw, 7rem); font-weight: 800; letter-spacing: -0.06em; line-height: 1; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .stat__label { margin: 0; color: var(--muted); }
-.team { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 40px; }
-.team--solo { grid-template-columns: 1fr; max-width: 720px; }
-.person { display: flex; align-items: center; gap: 22px; padding: 28px; border-radius: var(--radius); border: 1px solid var(--line); background: var(--card); }
-.person h3 { font-family: var(--display); font-size: 1.3rem; margin-bottom: .25em; }
-.person p { margin: 0; }
-.person__ava { flex: none; display: grid; place-items: center; width: 68px; height: 68px; border-radius: 50%; background: var(--grad); color: var(--on-grad); font-family: var(--display); font-weight: 800; font-size: 1.5rem; }
-.person__ava--2 { background: var(--text); color: var(--bg); }
 
 /* ---------- FAQ ---------- */
 .faq { border-top: 1px solid var(--line); }
@@ -718,7 +711,6 @@ a { color: inherit; }
   .stats { grid-template-columns: 1fr; }
   .stat, .stat + .stat { padding: 28px 0; border-left: 0; }
   .stat + .stat { border-top: 1px solid var(--line); }
-  .team { grid-template-columns: 1fr; }
   .plan { padding: 30px 24px; }
   .form__row { grid-template-columns: 1fr; }
   .faq summary { padding-right: 44px; }
