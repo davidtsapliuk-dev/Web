@@ -54,7 +54,7 @@ T={
 '05 — Студия':'05 — Studio','Прямой контакт.':'Direkter Kontakt.','Без посредников.':'Ohne Vermittler.',
 'контактное лицо от брифа до запуска':'Ansprechpartner vom Briefing bis zum Launch','шаблонов и конструкторов':'Templates und Baukästen',
 'проект одновременно, не больше':'Projekt gleichzeitig, nicht mehr',
-'06 — Вопросы':'06 — Fragen','Частые вопросы':'Häufige Fragen',
+'07 — Вопросы':'07 — Fragen','Частые вопросы':'Häufige Fragen',
 'Может ли цена вырасти в процессе?':'Kann der Preis während des Projekts steigen?',
 'Нет. Итоговая стоимость фиксирована: она определяется выбранным тарифом и указывается в договоре. Никаких скрытых доплат и сюрпризов: если вы сами захотите добавить что-то сверх оговорённого, мы сначала назовём цену, и без вашего согласия она не изменится.':'Nein. Der Endpreis ist fest: Er ergibt sich aus dem gewählten Paket und steht im Vertrag. Keine versteckten Zusatzkosten, keine Überraschungen: Wenn Sie selbst etwas über den vereinbarten Umfang hinaus wünschen, nennen wir zuerst den Preis — ohne Ihre Zustimmung ändert sich nichts.',
 'Как менять тексты и фото на сайте?':'Wie ändere ich Texte und Fotos auf der Website?',
@@ -65,7 +65,7 @@ T={
 'Каждый этап согласовывается с вами, поэтому сюрпризов в конце не бывает. Если дизайн не попал в ожидания, мы сделаем новую концепцию.':'Jede Phase wird mit Ihnen abgestimmt, deshalb gibt es am Ende keine Überraschungen. Trifft das Design nicht Ihre Erwartungen, erstellen wir ein neues Konzept.',
 'Кому принадлежит сайт?':'Wem gehört die Website?',
 'Вам. Домен, хостинг и исходный код оформляются на вас, все доступы передаём после запуска.':'Ihnen. Domain, Hosting und Quellcode laufen auf Ihren Namen, alle Zugänge übergeben wir nach dem Launch.',
-'07 — Контакт':'07 — Kontakt','Давайте сделаем':'Lassen Sie uns','что-то красивое':'etwas Schönes bauen',
+'08 — Контакт':'08 — Kontakt','Давайте сделаем':'Lassen Sie uns','что-то красивое':'etwas Schönes bauen',
 'Первый разбор идеи — бесплатно. Ответим в течение рабочего дня.':'Die erste Analyse Ihrer Idee ist kostenlos. Wir antworten innerhalb eines Werktags.',
 'Имя':'Name','WhatsApp или e-mail':'WhatsApp oder E-Mail','Тариф':'Paket','Пока не знаю':'Noch unsicher','Другое':'Sonstiges',
 'О проекте':'Über das Projekt',
@@ -85,6 +85,8 @@ T={
 'Как проходит общение?':'Wie läuft die Kommunikation ab?',
 'Письменно — в WhatsApp или по почте. Все договорённости остаются в переписке, ничего не теряется. Прогресс вы в любой момент видите на тестовом адресе.':'Schriftlich — per WhatsApp oder E-Mail. Alle Absprachen bleiben im Verlauf festgehalten, nichts geht verloren. Den Fortschritt sehen Sie jederzeit unter einer Testadresse.',
 'Например: чем занимается ваш бизнес? Что должен делать сайт? Есть ли сайты, которые вам нравятся?':'Zum Beispiel: Was macht Ihr Unternehmen? Was soll die Website leisten? Gibt es Websites, die Ihnen gefallen?',
+'06 — Отзывы':'06 — Kundenstimmen','Что говорят':'Was unsere','клиенты':'Kunden sagen',
+'Студия только открылась, поэтому отзывов пока нет. Они появятся здесь после первых проектов — только настоящие и с согласия клиентов.':'Das Studio ist gerade gestartet, deshalb gibt es noch keine Bewertungen. Sie erscheinen hier nach den ersten Projekten — nur echte und mit Zustimmung der Kunden.',
 }
 # hero word
 s,n=re.subn(r'<span class="hero__word" aria-label="Сайты">.*?<span class="hero__line"','<span class="hero__word" aria-label="Websites">'+''.join(f'<span class="ch" aria-hidden="true">{c}</span>' for c in 'Websites')+'<span class="hero__line"',s,flags=re.S); assert n==1

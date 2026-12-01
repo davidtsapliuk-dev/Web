@@ -554,6 +554,19 @@ a { color: inherit; }
 .stat__num { margin: 0 0 .3rem; font-family: var(--display); font-size: clamp(3.4rem, 8vw, 7rem); font-weight: 800; letter-spacing: -0.06em; line-height: 1; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .stat__label { margin: 0; color: var(--muted); }
 
+/* ---------- Отзывы ---------- */
+.reviews { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.review { margin: 0; display: flex; flex-direction: column; gap: 22px; padding: 32px; border-radius: var(--radius); border: 1px solid var(--line); background: var(--card); }
+.review__text { margin: 0; flex: 1; font-size: 1.05rem; line-height: 1.65; }
+.review__text::before { content: "“"; display: block; margin-bottom: .2em; font-family: var(--display); font-size: 3rem; line-height: .6; color: var(--g2); }
+.review__who { display: grid; gap: 2px; padding-top: 18px; border-top: 1px solid var(--line); }
+.review__who b { font-family: var(--display); font-weight: 700; }
+.review__who span { font-size: .88rem; color: var(--muted); }
+/* Пока отзывов нет — одна широкая карточка-заглушка */
+.review--empty { grid-column: 1 / -1; align-items: flex-start; border: 1.5px dashed var(--line-2); background: transparent; }
+.review--empty p { margin: 0; max-width: 620px; color: var(--muted); font-size: 1.05rem; }
+.review__mark { font-family: var(--display); font-size: 4.5rem; line-height: .6; height: .45em; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
 /* ---------- FAQ ---------- */
 .faq { border-top: 1px solid var(--line); }
 .faq details { border-bottom: 1px solid var(--line); }
@@ -673,6 +686,7 @@ a { color: inherit; }
 
 /* ---------- Адаптив ---------- */
 @media (max-width: 1000px) {
+  .reviews { grid-template-columns: 1fr; }
   .desk { --dw: min(44vw, 347px); top: 128px; right: 70px; translate: 0 0; }
   .plans { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; }
   .work { grid-template-columns: 1fr; max-width: 640px; margin: 0 auto; }
@@ -770,7 +784,7 @@ a { color: inherit; }
 .anim-off, .anim-off *, .anim-off *::before, .anim-off *::after { animation-play-state: paused !important; }
 
 /* Нижние разделы браузер не отрисовывает, пока до них не долистали */
-#about, #faq, .footer { content-visibility: auto; contain-intrinsic-size: auto 900px; }
+#about, #reviews, #faq, .footer { content-visibility: auto; contain-intrinsic-size: auto 900px; }
 
 /* Анимации, привязанные к прокрутке, считает сам браузер (вне основного потока).
    Где это не поддерживается, работает прежний вариант на JS */
