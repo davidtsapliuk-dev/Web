@@ -66,7 +66,7 @@ T={
 'Кому принадлежит сайт?':'Wem gehört die Website?',
 'Вам. Домен, хостинг и исходный код оформляются на вас, все доступы передаём после запуска.':'Ihnen. Domain, Hosting und Quellcode laufen auf Ihren Namen, alle Zugänge übergeben wir nach dem Launch.',
 '07 — Контакт':'07 — Kontakt','Давайте сделаем':'Lassen Sie uns','что-то красивое':'etwas Schönes bauen',
-'Первая консультация бесплатная. Ответим в течение рабочего дня.':'Die Erstberatung ist kostenlos. Wir antworten innerhalb eines Werktags.',
+'Первый разбор идеи — бесплатно. Ответим в течение рабочего дня.':'Die erste Analyse Ihrer Idee ist kostenlos. Wir antworten innerhalb eines Werktags.',
 'Имя':'Name','WhatsApp или e-mail':'WhatsApp oder E-Mail','Тариф':'Paket','Пока не знаю':'Noch unsicher','Другое':'Sonstiges',
 'О проекте':'Über das Projekt',
 'Я согласен(-на) на обработку моих данных для ответа на заявку согласно':'Ich willige in die Verarbeitung meiner Daten zur Beantwortung meiner Anfrage gemäß der',
@@ -83,6 +83,9 @@ T={
 'Отвечает на языке клиента':'Antwortet in der Sprache des Kunden',
 'Настройка под DSGVO':'DSGVO-konforme Einrichtung',
 'Добавить':'Hinzufügen',
+'Как проходит общение?':'Wie läuft die Kommunikation ab?',
+'Письменно — в WhatsApp или по почте. Все договорённости остаются в переписке, ничего не теряется. Прогресс вы в любой момент видите на тестовом адресе.':'Schriftlich — per WhatsApp oder E-Mail. Alle Absprachen bleiben im Verlauf festgehalten, nichts geht verloren. Den Fortschritt sehen Sie jederzeit unter einer Testadresse.',
+'Например: чем занимается ваш бизнес? Что должен делать сайт? Есть ли сайты, которые вам нравятся?':'Zum Beispiel: Was macht Ihr Unternehmen? Was soll die Website leisten? Gibt es Websites, die Ihnen gefallen?',
 }
 # hero word
 s,n=re.subn(r'<span class="hero__word" aria-label="Сайты">.*?<span class="hero__line"','<span class="hero__word" aria-label="Websites">'+''.join(f'<span class="ch" aria-hidden="true">{c}</span>' for c in 'Websites')+'<span class="hero__line"',s,flags=re.S); assert n==1
