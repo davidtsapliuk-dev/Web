@@ -543,7 +543,9 @@ a { color: inherit; }
 .plan--addon:hover { border-color: var(--g3); }
 .plan--addon .plan__name { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .badge--addon { background: transparent; color: var(--g3); border: 1px solid rgba(95, 212, 255, .5); }
-.pick__opts--addon { margin-top: 10px; }
+.btn--soon { cursor: default; opacity: .55; }
+.btn--soon::before { display: none; }
+.btn--soon:hover { color: var(--text); }
 
 /* ---------- Студия ---------- */
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
