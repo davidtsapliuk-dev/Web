@@ -22,6 +22,7 @@
 .c-btns u { padding: .9em 1.6em; border-radius: 99px; background: var(--acc); color: #fff; box-shadow: 0 .8em 1.6em -.8em rgba(200,85,61,.8); }
 .c-btns span { border-bottom: 1.5px solid currentColor; }
 .c-art { position: relative; height: 18em; }
+.c-art::before { content: ""; position: absolute; left: 50%; top: 52%; width: 16.5em; aspect-ratio: 1; translate: -50% -50%; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #efd3b9, #e2bb98); opacity: .75; }
 .c-cup { position: absolute; left: 50%; top: 52%; width: 13em; aspect-ratio: 1; translate: -50% -50%; border-radius: 50%;
   background: radial-gradient(circle at 46% 44%, #4a2a17 0 10%, #2b170c 11% 33%, #6f4325 34% 38%, #3b2213 39% 41%, #fbf7f1 42% 58%, #e6d9c6 59% 61%, transparent 62%);
   filter: drop-shadow(1.4em 1.6em 1.2em rgba(42,26,18,.28)); }
@@ -44,11 +45,14 @@
 .c-bags p { margin-top: 1em !important; font-weight: 700; }
 .c-bags small { display: block; font-size: .8em; opacity: .65; }
 .c-price { display: block; margin-top: .4em; font-size: .95em; color: var(--acc); }
-.c-bag { position: relative; display: grid; place-items: center; height: 12em; border-radius: .4em .4em .8em .8em; background: linear-gradient(90deg, rgba(0,0,0,.08), transparent 20% 80%, rgba(0,0,0,.12)), var(--acc); clip-path: polygon(6% 0, 94% 0, 100% 10%, 100% 100%, 0 100%, 0 10%); }
-.c-bag::before { content: ""; position: absolute; left: 0; right: 0; top: 10%; height: 2px; background: rgba(0,0,0,.18); }
-.c-bag b { padding: .9em .7em; min-width: 50%; text-align: center; background: var(--paper); font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 1.2em; box-shadow: 0 0 0 .25em var(--paper), 0 0 0 .32em var(--ink); }
-.c-bag--2 { background: linear-gradient(90deg, rgba(0,0,0,.08), transparent 20% 80%, rgba(0,0,0,.12)), #7a8450; }
-.c-bag--3 { background: linear-gradient(90deg, rgba(0,0,0,.15), transparent 20% 80%, rgba(0,0,0,.2)), #2a1a12; }
+.c-bags > div { padding: 1.4em 1.4em 1.6em; border-radius: 1.2em; background: #eadfcd; }
+.c-bag { --bag: var(--acc); position: relative; display: grid; place-items: center; width: 64%; height: 12em; margin: .8em auto 0; border-radius: .3em .3em .9em .9em;
+  background: linear-gradient(90deg, rgba(0,0,0,.16), rgba(255,255,255,.1) 16%, transparent 30% 70%, rgba(0,0,0,.18)), var(--bag); box-shadow: 0 1.4em 1.6em -1em rgba(42,26,18,.5); }
+.c-bag::before { content: ""; position: absolute; left: -4%; right: -4%; top: -.6em; height: 1.7em; border-radius: .25em; background: repeating-linear-gradient(90deg, rgba(0,0,0,.2) 0 2px, transparent 2px 6px), var(--bag); filter: brightness(.82); }
+.c-bag::after { content: ""; position: absolute; right: 13%; top: 24%; width: .9em; height: .9em; border-radius: 50%; background: rgba(0,0,0,.22); box-shadow: inset 0 0 0 .22em rgba(255,255,255,.22); }
+.c-bag b { padding: .8em .6em; min-width: 68%; text-align: center; background: var(--paper); font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 1.1em; box-shadow: 0 0 0 .2em var(--paper), 0 0 0 .27em var(--ink); }
+.c-bag--2 { --bag: #77834d; }
+.c-bag--3 { --bag: #3a2418; }
 .c-menu { display: grid; grid-template-columns: 1fr 1.3fr; gap: 2em; padding: 3em var(--px); }
 .c-note { font-size: .85em; opacity: .65; }
 .c-list { display: grid; gap: .9em; align-content: start; padding-top: .8em; }
@@ -75,7 +79,8 @@
 .b-btns u { padding: .9em 1.4em; background: var(--y); color: #111214; }
 .b-btns span { padding: .9em 1.4em; border: 1px solid #55585f; }
 .b-art { position: relative; overflow: hidden; background: repeating-linear-gradient(0deg, transparent 0 2.4em, rgba(255,255,255,.04) 2.4em calc(2.4em + 1px)), repeating-linear-gradient(90deg, transparent 0 2.4em, rgba(255,255,255,.04) 2.4em calc(2.4em + 1px)); }
-.b-crane { position: absolute; left: 4%; bottom: 0; width: 80%; stroke: var(--y); stroke-width: 2.2; }
+.b-crane { position: absolute; left: 0; bottom: 0; height: 96%; width: auto; max-width: 92%; stroke: var(--y); stroke-width: 1.8; }
+.pg .b-fill { fill: var(--y); stroke: none; }
 .b-blk { position: absolute; bottom: 0; background: #2a2c31; box-shadow: inset 0 .4em 0 #34373d; }
 .b-blk--1 { left: 50%; width: 22%; height: 40%; }
 .b-blk--2 { left: 74%; width: 22%; height: 62%; background: repeating-linear-gradient(#2a2c31 0 1.2em, #3a3d44 1.2em 1.5em); }
@@ -178,16 +183,32 @@
 .f-sig { font-family: Georgia, "Times New Roman", serif; font-style: italic; opacity: .6; }
 .f-gal { display: grid; grid-template-columns: repeat(3, 1fr); grid-auto-rows: 7em; gap: .7em; padding: 0 .7em; }
 .f-ph { position: relative; overflow: hidden; }
-.f-ph::after { content: ""; position: absolute; left: 50%; bottom: 0; width: 34%; aspect-ratio: 1 / 1.6; translate: -50% 20%; border-radius: 50% 50% 0 0; background: rgba(0,0,0,.45); box-shadow: 0 -1.2em 0 -.6em rgba(0,0,0,.45); }
-.f-ph--a { grid-row: span 5; background: linear-gradient(170deg, #c9a184, #4b3a35); }
-.f-ph--b { grid-row: span 2; background: linear-gradient(200deg, #445168, #14161d); }
-.f-ph--b::after { display: none; }
-.f-ph--c { grid-row: span 2; background: linear-gradient(160deg, #d8cdbd, #6b6258); }
-.f-ph--d { grid-row: span 2; background: linear-gradient(150deg, #6f6a66, #24201f); }
-.f-ph--e { grid-row: span 2; background: radial-gradient(circle at 70% 30%, #f0d9b5, #8a6a55 60%, #3a2c26); }
-.f-ph--e::after { left: 35%; }
-.f-ph--f { grid-row: span 1; grid-column: 2 / 4; background: linear-gradient(180deg, #8fa0b3, #2b3445 70%); }
-.f-ph--f::after { display: none; }
+.f-ph::before, .f-ph::after { content: ""; position: absolute; }
+/* портреты: голова и плечи с контровым светом */
+.f-ph--a { grid-row: span 5; background: radial-gradient(70% 50% at 78% 18%, #f3d6b0, transparent 70%), linear-gradient(170deg, #c79a7b, #5a4038 70%, #2b201d); }
+.f-ph--e { grid-row: span 2; background: radial-gradient(60% 60% at 80% 20%, #f6e2c0, transparent 70%), linear-gradient(160deg, #b88a68, #4a362e); }
+.f-ph--a::before, .f-ph--e::before { left: 50%; top: 30%; width: 26%; aspect-ratio: .8; translate: -50% 0; border-radius: 50% 50% 46% 46%; background: linear-gradient(100deg, #2a1d19 58%, #d39a70); }
+.f-ph--a::after, .f-ph--e::after { left: 50%; bottom: -8%; width: 76%; height: 44%; translate: -50% 0; border-radius: 48% 48% 0 0; background: linear-gradient(100deg, #241915 62%, #8f6044); }
+.f-ph--e::before { left: 36%; top: 20%; width: 22%; }
+.f-ph--e::after { left: 36%; width: 62%; height: 46%; }
+/* ночной город: огни в расфокусе и силуэт крыш */
+.f-ph--b { grid-row: span 2; background:
+  radial-gradient(circle at 18% 42%, rgba(255,196,120,.85) 0 3%, transparent 7%), radial-gradient(circle at 36% 30%, rgba(255,140,90,.7) 0 4%, transparent 9%),
+  radial-gradient(circle at 58% 46%, rgba(255,220,160,.8) 0 2.5%, transparent 6%), radial-gradient(circle at 76% 28%, rgba(120,170,255,.6) 0 4%, transparent 9%),
+  radial-gradient(circle at 88% 52%, rgba(255,196,120,.7) 0 3%, transparent 7%), linear-gradient(180deg, #1c2440, #0b0e18); }
+.f-ph--b::after { left: 0; right: 0; bottom: 0; height: 36%; background: #07090f; clip-path: polygon(0 100%, 0 40%, 10% 40%, 10% 15%, 18% 15%, 18% 50%, 28% 50%, 28% 0, 36% 0, 36% 35%, 48% 35%, 48% 20%, 58% 20%, 58% 55%, 68% 55%, 68% 10%, 78% 10%, 78% 45%, 90% 45%, 90% 25%, 100% 25%, 100% 100%); }
+/* море на закате с дорожкой от солнца */
+.f-ph--c { grid-row: span 2; background: linear-gradient(180deg, #e2b894 0%, #efcfae 54%, #556a80 54.5%, #2d3b4c 100%); }
+.f-ph--c::before { left: 60%; top: 36%; width: 16%; aspect-ratio: 1; translate: -50% 0; border-radius: 50%; background: #fff3dc; box-shadow: 0 0 2.4em .6em rgba(255,220,170,.8); }
+.f-ph--c::after { left: 60%; top: 57%; width: 14%; height: 40%; translate: -50% 0; background: repeating-linear-gradient(#ffe6c4 0 2px, transparent 2px 7px); opacity: .55; -webkit-mask: linear-gradient(#000, transparent); mask: linear-gradient(#000, transparent); }
+/* лес в тумане */
+.f-ph--d { grid-row: span 2; background: linear-gradient(180deg, #d4d9cf, #8c9989); }
+.f-ph--d::before { left: 0; right: 0; bottom: 0; height: 72%; background: #5d6b5a; opacity: .75; clip-path: polygon(0 100%, 0 45%, 7% 10%, 14% 50%, 22% 5%, 30% 48%, 38% 15%, 46% 55%, 55% 8%, 63% 50%, 72% 20%, 80% 55%, 88% 12%, 96% 50%, 100% 30%, 100% 100%); }
+.f-ph--d::after { left: 0; right: 0; bottom: 0; height: 46%; background: #26302a; clip-path: polygon(0 100%, 0 30%, 10% 0, 20% 40%, 32% 6%, 44% 45%, 56% 0, 68% 42%, 80% 10%, 92% 40%, 100% 18%, 100% 100%); }
+/* озеро с отражением гор */
+.f-ph--f { grid-row: span 1; grid-column: 2 / 4; background: linear-gradient(180deg, #9fb0c2 0%, #d6c3b0 48%, #47566a 50%, #2b3445 100%); }
+.f-ph--f::before { left: 0; right: 0; top: 14%; height: 36%; background: #4d5566; clip-path: polygon(0 100%, 0 60%, 14% 30%, 26% 62%, 40% 8%, 54% 58%, 66% 26%, 80% 64%, 92% 34%, 100% 52%, 100% 100%); }
+.f-ph--f::after { left: 0; right: 0; top: 50%; height: 30%; background: #4d5566; opacity: .35; clip-path: polygon(0 0, 0 40%, 14% 70%, 26% 38%, 40% 92%, 54% 42%, 66% 74%, 80% 36%, 92% 66%, 100% 48%, 100% 0); }
 .f-pk { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; margin: 3.4em var(--px); background: #2a2a2c; border: 1px solid #2a2a2c; }
 .f-pk p { padding: 1.6em; background: #0c0c0d; font-size: .82em; color: #a8a49e; }
 .f-pk p.is-on { background: #eeeae4; color: #3a3836; }
@@ -213,7 +234,7 @@
 .cx .f-hero { min-height: 32em; }
 .cx .f-cap { left: var(--px); }
 .cx .b-stats { padding: 0 calc(var(--px) - 1.28em); }
-.cx .b-crane { width: min(80%, 26em); left: 8%; }
+.cx .b-crane { left: 4%; }
 @media (max-width: 700px) {
   .cx .pg { --px: 18px; font-size: 13px; }
   .cx-bar { font-size: 12px; }
@@ -234,4 +255,32 @@
   .cx .f-gal { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cx .f-ph--a { grid-row: span 3; }
   .cx .f-ph--f { grid-column: 1 / -1; }
+}
+
+/* ===== Живость полной страницы: появление, отклик на наведение, бегущая строка ===== */
+.cx .pg u, .cx .p-btn, .cx .c-btns span, .cx .b-btns span, .cx .p-link, .cx .f-foot u, .cx .b-foot u { cursor: pointer; transition: transform .35s cubic-bezier(.22,1,.36,1), filter .35s, background-color .35s, color .35s; }
+.cx .pg u:hover, .cx .p-btn:hover, .cx .b-btns span:hover { transform: translateY(-2px); filter: brightness(1.08); }
+.cx .b-btns span:hover { background: #f2f2ee; color: #111214; }
+.cx .c-btns span:hover, .cx .p-link:hover, .cx .f-foot u:hover { opacity: .7; }
+.cx .c-nav span, .cx .b-nav span, .cx .p-nav span, .cx .f-nav span { cursor: pointer; transition: opacity .3s, color .3s; }
+.cx .c-nav span:hover, .cx .p-nav span:hover, .cx .f-nav span:hover { opacity: .55; }
+.cx .b-nav span:hover { color: var(--y); }
+.cx .c-bags > div, .cx .p-cards p, .cx .b-grid div, .cx .p-team p, .cx .f-pk p { transition: transform .5s cubic-bezier(.22,1,.36,1), box-shadow .5s; }
+.cx .c-bags > div:hover, .cx .p-cards p:hover, .cx .p-team p:hover { transform: translateY(-5px); }
+.cx .p-cards p:hover { box-shadow: 0 1.6em 3em -1.6em rgba(18,50,45,.45); }
+.cx .b-grid div:hover { background: #17181b; }
+.cx .b-svc p:not(.b-h) { cursor: pointer; transition: color .3s, padding-left .4s cubic-bezier(.22,1,.36,1); }
+.cx .b-svc p:not(.b-h):hover { color: var(--y); padding-left: .4em; }
+.cx .f-ph { transition: filter .6s; }
+.cx .f-gal:hover .f-ph:not(:hover) { filter: brightness(.6) saturate(.8); }
+.cx .c-band span { display: inline-block; animation: cxBand 40s linear infinite; }
+@keyframes cxBand { to { transform: translateX(-50%); } }
+@keyframes cxIn { from { opacity: 0; transform: translateY(24px); } }
+.cx .c-copy > *, .cx .c-art, .cx .b-copy > *, .cx .b-art, .cx .p-hero > div:first-child > *, .cx .p-art, .cx .f-title, .cx .f-cap, .cx .f-count { animation: cxIn 1s cubic-bezier(.22,1,.36,1) both; }
+.cx .c-copy > :nth-child(2), .cx .b-copy > :nth-child(2), .cx .p-hero > div:first-child > :nth-child(2), .cx .f-cap { animation-delay: .08s; }
+.cx .c-copy > :nth-child(3), .cx .b-copy > :nth-child(3), .cx .p-hero > div:first-child > :nth-child(3), .cx .f-count { animation-delay: .16s; }
+.cx .c-copy > :nth-child(n+4), .cx .b-copy > :nth-child(n+4), .cx .p-hero > div:first-child > :nth-child(n+4) { animation-delay: .24s; }
+.cx .c-art, .cx .b-art, .cx .p-art { animation-delay: .2s; animation-duration: 1.4s; }
+@media (prefers-reduced-motion: reduce) {
+  .cx *, .cx *::before, .cx *::after { animation: none !important; transition: none !important; }
 }
