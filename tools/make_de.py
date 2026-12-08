@@ -19,6 +19,7 @@ T={
 'Запуск':'Launch',
 'Домен, хостинг, SEO, DSGVO и безопасность. Остаёмся на связи после запуска.':'Domain, Hosting, SEO, DSGVO und Sicherheit. Auch nach dem Launch sind wir für Sie da.',
 '02 — Работы':'02 — Arbeiten','Скоро':'Bald',
+'Открыть сайт ↗':'Website öffnen ↗','Открыть концепт: ':'Konzept öffnen: ','.html#ru"':'.html#de"',
 'Пока — концепты.':'Vorerst Konzepte.','Дизайн без шаблонов':'Design ohne Templates',
 'Студия только открылась, поэтому вместо портфолио показываем концепты: у каждого сайта свой характер, а не общий шаблон. Ваш проект может стать первым настоящим в этом списке.':'Das Studio ist gerade gestartet, deshalb zeigen wir statt eines Portfolios Konzepte: Jede Website hat ihren eigenen Charakter statt einer gemeinsamen Vorlage. Ihr Projekt kann das erste echte in dieser Liste sein.',
 'Концепт · Кофейня':'Konzept · Café','Журнальная вёрстка':'Editoriales Layout',

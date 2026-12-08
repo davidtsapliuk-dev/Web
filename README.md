@@ -8,6 +8,7 @@
 
 - `index.html`, `styles.css`, `script.js`, `boot.js` — сайт
 - `de.html` — немецкая версия; собирается из `index.html` командой `python3 tools/make_de.py` (словарь переводов внутри скрипта: новый русский текст — добавьте его перевод туда). Переключатель RU / DE — в шапке
+- `concepts/` — концепты сайтов из раздела «Работы»: мини-версии в окнах на главной открываются по клику как полные страницы `concepts/*.html`. Разметка — в `index.html`; после правок запустите `python3 tools/make_de.py`, затем `python3 tools/make_concepts.py`. Стили — `concepts/concepts.css`
 - `fonts/` — шрифты Manrope и Unbounded (SIL OFL 1.1), хранится локально: никаких запросов к Google Fonts (DSGVO)
 - `consent.js` + `vendor/cookieconsent/` — cookie-баннер на CookieConsent v3 (MIT), **сейчас выключен**
 
